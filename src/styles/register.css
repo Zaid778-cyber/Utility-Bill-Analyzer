@@ -1,0 +1,104 @@
+.reg-page {
+   height: 100vh;
+   display: flex;
+   background: #050505;
+   color: white;
+   font-family: 'Inter', sans-serif;
+ }
+ 
+ .reg-split-container {
+   display: flex;
+   width: 100%;
+ }
+ 
+ /* Branding Side */
+ .reg-info-side {
+   flex: 1;
+   background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 60px;
+   position: relative;
+   overflow: hidden;
+ }
+ 
+ .reg-info-side::before {
+   content: "";
+   position: absolute;
+   width: 150%;
+   height: 150%;
+   background: url('https://www.transparenttextures.com/patterns/cubes.png');
+   opacity: 0.1;
+ }
+ 
+ /* Form Side */
+ .reg-form-side {
+   flex: 1.2;
+   background: #0f172a;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 40px;
+ }
+ 
+ .reg-form-card {
+   width: 100%;
+   max-width: 480px;
+ }
+ 
+ .input-box {
+   position: relative;
+   margin-bottom: 20px;
+ }
+ 
+ .input-box .icon {
+   position: absolute;
+   left: 15px;
+   top: 15px;
+   color: #64748b;
+ }
+ 
+ .input-box input {
+   width: 100%;
+   padding: 15px 15px 15px 45px;
+   background: #1e293b;
+   border: 1px solid #334155;
+   border-radius: 12px;
+   color: white;
+   transition: all 0.3s;
+ }
+ 
+ .input-box input:focus {
+   border-color: #6366f1;
+   box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+ }
+ 
+ /* Password Strength Meter */
+ .strength-bar {
+   height: 4px;
+   width: 0%;
+   background: #ef4444;
+   margin-top: 8px;
+   border-radius: 2px;
+   transition: 0.4s;
+ }
+ .score-1 { width: 25%; background: #ef4444; }
+ .score-2 { width: 50%; background: #f59e0b; }
+ .score-3 { width: 75%; background: #10b981; }
+ .score-4 { width: 100%; background: #06b6d4; }
+ 
+ .reg-btn {
+   width: 100%;
+   padding: 16px;
+   background: #6366f1;
+   color: white;
+   border: none;
+   border-radius: 12px;
+   font-weight: 600;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 10px;
+   cursor: pointer;
+ }
